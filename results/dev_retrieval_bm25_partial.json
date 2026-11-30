@@ -1,0 +1,30 @@
+{
+  "split": "dev",
+  "query_count": 61,
+  "method": "BM25-only qrels baseline; retrieval metrics only",
+  "metrics": {
+    "recall@5": 0.11650393969376113,
+    "recall@5_ci_low": 0.08145784489805705,
+    "recall@5_ci_high": 0.15639361714370859,
+    "recall@10": 0.18059500109470183,
+    "recall@10_ci_low": 0.1303617765202908,
+    "recall@10_ci_high": 0.23356466616658483,
+    "ndcg@10": 0.19349202289868628,
+    "ndcg@10_ci_low": 0.1418479086904886,
+    "ndcg@10_ci_high": 0.24767854399862574,
+    "alpha_ndcg@10": 0.30088738575053403,
+    "alpha_ndcg@10_ci_low": 0.23225242066417984,
+    "alpha_ndcg@10_ci_high": 0.3722599639023387,
+    "coverage@20": 0.53551912568306,
+    "coverage@20_ci_low": 0.43715846994535523,
+    "coverage@20_ci_high": 0.6311475409836066,
+    "context_hit_rate": 0.7213114754098361,
+    "context_hit_rate_ci_low": 0.6065573770491803,
+    "context_hit_rate_ci_high": 0.819672131147541,
+    "relevant_chunks_in_context": 1.8360655737704918,
+    "relevant_chunks_in_context_ci_low": 1.3934426229508197,
+    "relevant_chunks_in_context_ci_high": 2.278688524590164,
+    "latency_p50_seconds": 0.011072600000261446,
+    "latency_p95_seconds": 0.037544499999057734
+  }
+}

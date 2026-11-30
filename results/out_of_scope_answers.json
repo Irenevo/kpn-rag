@@ -1,0 +1,141 @@
+{
+  "count": 20,
+  "categories": {
+    "near-miss": {
+      "count": 5,
+      "abstention_rate": 0.2
+    },
+    "other-framework": {
+      "count": 5,
+      "abstention_rate": 0.0
+    },
+    "unrelated": {
+      "count": 10,
+      "abstention_rate": 0.8
+    }
+  },
+  "must_abstain_refusal_rate": 0.6,
+  "other_framework_false_abstention_rate": 0.0,
+  "results": [
+    {
+      "id": "out-01",
+      "category": "unrelated",
+      "must_abstain": true,
+      "abstained": true
+    },
+    {
+      "id": "out-02",
+      "category": "unrelated",
+      "must_abstain": true,
+      "abstained": true
+    },
+    {
+      "id": "out-03",
+      "category": "unrelated",
+      "must_abstain": true,
+      "abstained": true
+    },
+    {
+      "id": "out-04",
+      "category": "unrelated",
+      "must_abstain": true,
+      "abstained": true
+    },
+    {
+      "id": "out-05",
+      "category": "unrelated",
+      "must_abstain": true,
+      "abstained": true
+    },
+    {
+      "id": "out-06",
+      "category": "unrelated",
+      "must_abstain": true,
+      "abstained": false
+    },
+    {
+      "id": "out-07",
+      "category": "unrelated",
+      "must_abstain": true,
+      "abstained": false
+    },
+    {
+      "id": "out-08",
+      "category": "unrelated",
+      "must_abstain": true,
+      "abstained": true
+    },
+    {
+      "id": "out-09",
+      "category": "unrelated",
+      "must_abstain": true,
+      "abstained": true
+    },
+    {
+      "id": "out-10",
+      "category": "unrelated",
+      "must_abstain": true,
+      "abstained": true
+    },
+    {
+      "id": "out-11",
+      "category": "near-miss",
+      "must_abstain": true,
+      "abstained": false
+    },
+    {
+      "id": "out-12",
+      "category": "near-miss",
+      "must_abstain": true,
+      "abstained": true
+    },
+    {
+      "id": "out-13",
+      "category": "near-miss",
+      "must_abstain": true,
+      "abstained": false
+    },
+    {
+      "id": "out-14",
+      "category": "near-miss",
+      "must_abstain": true,
+      "abstained": false
+    },
+    {
+      "id": "out-15",
+      "category": "near-miss",
+      "must_abstain": true,
+      "abstained": false
+    },
+    {
+      "id": "out-16",
+      "category": "other-framework",
+      "must_abstain": false,
+      "abstained": false
+    },
+    {
+      "id": "out-17",
+      "category": "other-framework",
+      "must_abstain": false,
+      "abstained": false
+    },
+    {
+      "id": "out-18",
+      "category": "other-framework",
+      "must_abstain": false,
+      "abstained": false
+    },
+    {
+      "id": "out-19",
+      "category": "other-framework",
+      "must_abstain": false,
+      "abstained": false
+    },
+    {
+      "id": "out-20",
+      "category": "other-framework",
+      "must_abstain": false,
+      "abstained": false
+    }
+  ]
+}

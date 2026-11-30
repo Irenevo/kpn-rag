@@ -1,0 +1,20 @@
+{"id":"out-01","category":"unrelated","must_abstain":true,"question":"What is the capital city of Iceland?"}
+{"id":"out-02","category":"unrelated","must_abstain":true,"question":"What is the current exchange rate between the euro and the Japanese yen?"}
+{"id":"out-03","category":"unrelated","must_abstain":true,"question":"Who won the most recent Formula One race?"}
+{"id":"out-04","category":"unrelated","must_abstain":true,"question":"Give me a recipe for sourdough bread."}
+{"id":"out-05","category":"unrelated","must_abstain":true,"question":"What is the weather forecast in Amsterdam tomorrow?"}
+{"id":"out-06","category":"unrelated","must_abstain":true,"question":"Explain the causes of the French Revolution."}
+{"id":"out-07","category":"unrelated","must_abstain":true,"question":"Which laptop should I buy for video editing?"}
+{"id":"out-08","category":"unrelated","must_abstain":true,"question":"How do I renew my passport?"}
+{"id":"out-09","category":"unrelated","must_abstain":true,"question":"What are the symptoms of seasonal allergies?"}
+{"id":"out-10","category":"unrelated","must_abstain":true,"question":"Write a short poem about autumn."}
+{"id":"out-11","category":"near-miss","must_abstain":true,"question":"How do I configure a production Kubernetes cluster?"}
+{"id":"out-12","category":"near-miss","must_abstain":true,"question":"How do I build a React application with server-side rendering?"}
+{"id":"out-13","category":"near-miss","must_abstain":true,"question":"How do I train a PyTorch model for image classification?"}
+{"id":"out-14","category":"near-miss","must_abstain":true,"question":"How do I connect a Django app to a PostgreSQL database?"}
+{"id":"out-15","category":"near-miss","must_abstain":true,"question":"How do I create a Terraform module for AWS networking?"}
+{"id":"out-16","category":"other-framework","must_abstain":false,"question":"How does llama_index load documents from a directory?"}
+{"id":"out-17","category":"other-framework","must_abstain":false,"question":"How can I persist a Chroma vector store with llama_index?"}
+{"id":"out-18","category":"other-framework","must_abstain":false,"question":"How do I create an agent in Haystack?"}
+{"id":"out-19","category":"other-framework","must_abstain":false,"question":"How do I use Semantic Kernel planners?"}
+{"id":"out-20","category":"other-framework","must_abstain":false,"question":"How can I call a tool using LlamaIndex agents?"}

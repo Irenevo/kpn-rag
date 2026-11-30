@@ -1,0 +1,36 @@
+{
+  "split": "dev",
+  "query_count": 61,
+  "layers": {
+    "retrieval_context_hit_rate": 0.8032786885245902,
+    "answer_nugget_recall": 0.6344086021505376,
+    "answer_nuggets_covered": 118,
+    "answer_nuggets_total": 186,
+    "reference_agreement_mean_1_to_5": 4.098360655737705,
+    "reference_contradiction_rate": 0.0,
+    "valid_citation_rate": 1.0,
+    "citations_valid": 270,
+    "citations_total": 270,
+    "citation_qrels_precision": 0.3888888888888889,
+    "qrels_judged_citations": 198,
+    "statements_carrying_citation_rate": 0.22674418604651161,
+    "statements_with_citations": 156,
+    "statements_total": 688,
+    "covered_nuggets_with_relevant_citation_rate": 0.6186440677966102,
+    "covered_nuggets_with_citation": 73,
+    "covered_nuggets_total": 118,
+    "citation_judge_sample_size": 15,
+    "citation_judge_full_support_rate": 0.5333333333333333,
+    "citation_judge_full_or_partial_rate": 0.8666666666666667,
+    "in_scope_abstention_rate": 0.01639344262295082
+  },
+  "operations": {
+    "latency_p50_seconds": 6.456509799998457,
+    "latency_p95_seconds": 10.22603429999981
+  },
+  "model_labels": {
+    "generator": "gpt-4.1-mini",
+    "judge": "gpt-4.1",
+    "embedding": "text-embedding-3-small"
+  }
+}

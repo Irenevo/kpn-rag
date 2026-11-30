@@ -1,0 +1,9 @@
+#!/bin/sh
+if [ -x ".venv/Scripts/python.exe" ]; then
+    exec .venv/Scripts/python.exe scripts/check_no_internal_refs.py --staged
+fi
+if command -v python >/dev/null 2>&1; then
+    exec python scripts/check_no_internal_refs.py --staged
+fi
+echo "Python is required for the local leak guard." >&2
+exit 2

@@ -1,0 +1,94 @@
+{
+  "split": "dev",
+  "metrics": {
+    "valid_citation_rate": 1.0,
+    "citations_valid": 270,
+    "citations_total": 270,
+    "citation_qrels_precision": 0.3888888888888889,
+    "qrels_judged_citations": 198,
+    "statements_carrying_citation_rate": 0.22674418604651161,
+    "statements_with_citations": 156,
+    "covered_nuggets_with_relevant_citation_rate": 0.6186440677966102,
+    "covered_nuggets_with_citation": 73,
+    "citation_judge_sample_size": 15,
+    "citation_judge_full_support_rate": 0.5333333333333333,
+    "citation_judge_full_or_partial_rate": 0.8666666666666667
+  },
+  "judge_decisions": [
+    {
+      "query_id": "75864073",
+      "doc_id": "langchain/docs/docs/integrations/document_loaders/unstructured_pdfloader.ipynb_0_3273",
+      "verdict": "none"
+    },
+    {
+      "query_id": "75864073",
+      "doc_id": "langchain/docs/docs/integrations/providers/unstructured.mdx_0_8234",
+      "verdict": "partial"
+    },
+    {
+      "query_id": "75864073",
+      "doc_id": "langchain/libs/community/langchain_community/document_loaders/pdf.py_0_8991",
+      "verdict": "partial"
+    },
+    {
+      "query_id": "75864073",
+      "doc_id": "langchain/libs/community/langchain_community/document_loaders/unstructured.py_0_9168",
+      "verdict": "full"
+    },
+    {
+      "query_id": "75952371",
+      "doc_id": "langchainjs/examples/src/models/llm/llm_advanced.ts_0_798",
+      "verdict": "full"
+    },
+    {
+      "query_id": "75952371",
+      "doc_id": "langchainjs/examples/src/llms/openai.ts_0_357",
+      "verdict": "partial"
+    },
+    {
+      "query_id": "75952371",
+      "doc_id": "langchainjs/examples/src/models/chat/integration_openai.ts_0_2082",
+      "verdict": "partial"
+    },
+    {
+      "query_id": "75952371",
+      "doc_id": "langchainjs/examples/src/models/llm/openai-batch.ts_0_597",
+      "verdict": "partial"
+    },
+    {
+      "query_id": "75952371",
+      "doc_id": "langchainjs/examples/src/memory/redis.ts_0_991",
+      "verdict": "full"
+    },
+    {
+      "query_id": "75979420",
+      "doc_id": "llama_index/docs/docs/module_guides/models/llms.md_0_6167",
+      "verdict": "none"
+    },
+    {
+      "query_id": "75979420",
+      "doc_id": "llama_index/docs/docs/module_guides/models/llms/usage_custom.md_0_5772",
+      "verdict": "full"
+    },
+    {
+      "query_id": "75979420",
+      "doc_id": "transformers/docs/source/ja/main_classes/trainer.md_17454_19746",
+      "verdict": "full"
+    },
+    {
+      "query_id": "75979420",
+      "doc_id": "llama_index/llama-index-integrations/llms/llama-index-llms-huggingface/README.md_0_2090",
+      "verdict": "full"
+    },
+    {
+      "query_id": "76111075",
+      "doc_id": "langchainjs/examples/src/indexes/vector_stores/chroma/fromDocs.ts_0_1037",
+      "verdict": "full"
+    },
+    {
+      "query_id": "76111075",
+      "doc_id": "langchainjs/docs/core_docs/docs/integrations/vectorstores/chroma.ipynb_0_6875",
+      "verdict": "full"
+    }
+  ]
+}
