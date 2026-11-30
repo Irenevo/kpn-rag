@@ -59,6 +59,7 @@ kpn-rag ingest
 kpn-rag chat
 kpn-rag ask "How do I return source documents from RetrievalQA?" --show-context
 kpn-rag eval-retrieval --split dev
+kpn-rag eval-retrieval --split test     # optional one-time held-out retrieval comparison
 kpn-rag eval-bm25 --split dev          # offline qrels baseline; no model API call
 kpn-rag eval-answers --split dev --out-of-scope
 kpn-rag eval-answers --split test
@@ -164,16 +165,41 @@ The handwritten out-of-scope set contains 20 questions: the system abstained on 
 must-abstain cases (0.60 refusal rate) and falsely abstained on 0/other cases. This small set is
 an initial check, not a broad safety guarantee.
 
-The BM25-only held-out retrieval baseline is retained for comparison; it is not the selected
-hybrid+HyDE system's final test score and does not measure generated answers or citations.
+The frozen retrieval configurations were evaluated once on the held-out test set; no test results
+were used for tuning.
 
-| Test BM25-only baseline | Queries | Recall@5 | Recall@10 (95% CI) | nDCG@10 | α-nDCG@10 | Nugget coverage@20 | Context hit@15 | Retrieval p50 / p95 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| BM25 | 142 | 0.093 | 0.168 (0.130–0.209) | 0.142 | 0.226 | 0.507 | 0.683 | 14 / 62 ms |
+| Test retrieval | Recall@5 | Recall@10 (95% CI) | nDCG@10 | α-nDCG@10 | Nugget coverage@20 | Context hit@15 | Latency p50 / p95 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| BM25 | 0.093 | 0.168 (0.130–0.209) | 0.142 | 0.226 | 0.507 | 0.683 | 11 / 65 ms |
+| Dense | 0.099 | 0.140 (0.106–0.177) | 0.140 | 0.224 | 0.521 | 0.634 | 166 / 207 ms |
+| Hybrid RRF | 0.129 | 0.189 (0.150–0.230) | 0.176 | 0.274 | 0.589 | 0.746 | 178 / 216 ms |
+| Hybrid RRF + HyDE | 0.149 | 0.217 (0.176–0.260) | 0.196 | 0.296 | 0.624 | 0.768 | 347 / 424 ms |
 
-The full held-out test answer/citation evaluation is currently running; its results will be added
-when complete. A 30-item blind human hand-check sample has been generated at
-`results/judge_handcheck.jsonl`; it needs human verdicts before agreement can be scored.
+Hybrid+HyDE had the strongest retrieval scores among the compared configurations on both splits.
+On test, its paired difference versus hybrid RRF was +0.028 Recall@10 (95% CI +0.009 to +0.050)
+and +0.020 nDCG@10 (95% CI +0.003 to +0.039).
+
+The selected hybrid+HyDE answer/citation evaluation was run once on the held-out test set:
+
+| Test answer / citation metric | Result |
+|---|---:|
+| Retrieval context hit rate | 109 / 142 (0.768) |
+| Answer nugget recall | 251 / 453 (0.554) |
+| Mean reference agreement (1–5) | 4.08 |
+| Reference contradiction rate | 0 / 142 (0.000) |
+| Valid citation markers | 498 / 500 (0.996) |
+| Qrels precision on judged citations | 173 / 366 (0.473) |
+| Statements with at least one citation | 336 / 1,434 (0.234) |
+| Covered nuggets with a qrels-relevant citation | 164 / 251 (0.653) |
+| Citation judge sample: full / partial-or-full support | 8 / 15 (0.533) / 13 / 15 (0.867) |
+| In-scope abstention rate | 13 / 142 (0.092) |
+| Answer latency p50 / p95 | 6.24 / 10.29 s |
+
+These are final held-out answer/citation results for the frozen prompt v2 and hybrid+HyDE
+configuration, and are separate from the qrels-based retrieval metrics above.
+
+A 30-item blind human hand-check sample has been generated at `results/judge_handcheck.jsonl`;
+it needs human verdicts before human/model agreement can be scored.
 
 ## Limitations
 

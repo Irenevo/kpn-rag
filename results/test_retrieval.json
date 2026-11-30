@@ -1,0 +1,163 @@
+{
+  "split": "test",
+  "query_count": 142,
+  "methods": {
+    "bm25": {
+      "recall@5": 0.09284946508886946,
+      "recall@5_ci_low": 0.07033684468892512,
+      "recall@5_ci_high": 0.11827861574441687,
+      "recall@10": 0.16791184194031192,
+      "recall@10_ci_low": 0.13028272239366417,
+      "recall@10_ci_high": 0.20934270507178546,
+      "ndcg@10": 0.14221412503686365,
+      "ndcg@10_ci_low": 0.11351398224303257,
+      "ndcg@10_ci_high": 0.17325208059605057,
+      "alpha_ndcg@10": 0.22637848180638567,
+      "alpha_ndcg@10_ci_low": 0.1891641268277743,
+      "alpha_ndcg@10_ci_high": 0.2675486469944171,
+      "coverage@20": 0.5069751844399731,
+      "coverage@20_ci_low": 0.4442488262910798,
+      "coverage@20_ci_high": 0.5726525821596243,
+      "context_hit_rate": 0.6830985915492958,
+      "context_hit_rate_ci_low": 0.6056338028169014,
+      "context_hit_rate_ci_high": 0.7605633802816901,
+      "relevant_chunks_in_context": 1.6971830985915493,
+      "relevant_chunks_in_context_ci_low": 1.4225352112676057,
+      "relevant_chunks_in_context_ci_high": 2.0211267605633805,
+      "latency_p50_seconds": 0.01088740000159305,
+      "latency_p95_seconds": 0.06487210000159394
+    },
+    "dense": {
+      "recall@5": 0.09928240887998241,
+      "recall@5_ci_low": 0.07521707219047968,
+      "recall@5_ci_high": 0.12623996124289866,
+      "recall@10": 0.13972583707572028,
+      "recall@10_ci_low": 0.10646524375278414,
+      "recall@10_ci_high": 0.1771709398305811,
+      "ndcg@10": 0.1400379693647883,
+      "ndcg@10_ci_low": 0.10753422271195433,
+      "ndcg@10_ci_high": 0.17531137117270382,
+      "alpha_ndcg@10": 0.22368134312772725,
+      "alpha_ndcg@10_ci_low": 0.1815713093773445,
+      "alpha_ndcg@10_ci_high": 0.2683390512311961,
+      "coverage@20": 0.5213615023474178,
+      "coverage@20_ci_low": 0.45469483568075114,
+      "coverage@20_ci_high": 0.5901408450704225,
+      "context_hit_rate": 0.6338028169014085,
+      "context_hit_rate_ci_low": 0.5563380281690141,
+      "context_hit_rate_ci_high": 0.7183098591549296,
+      "relevant_chunks_in_context": 1.5070422535211268,
+      "relevant_chunks_in_context_ci_low": 1.2535211267605635,
+      "relevant_chunks_in_context_ci_high": 1.767605633802817,
+      "latency_p50_seconds": 0.16592990000026475,
+      "latency_p95_seconds": 0.20720470000014757
+    },
+    "hybrid": {
+      "recall@5": 0.1285059518046648,
+      "recall@5_ci_low": 0.09782336678874395,
+      "recall@5_ci_high": 0.16375477826017779,
+      "recall@10": 0.1886063612768231,
+      "recall@10_ci_low": 0.15006188401632242,
+      "recall@10_ci_high": 0.23012747137712047,
+      "ndcg@10": 0.17611568209843553,
+      "ndcg@10_ci_low": 0.1421436772917282,
+      "ndcg@10_ci_high": 0.21441875065283475,
+      "alpha_ndcg@10": 0.27382692668149144,
+      "alpha_ndcg@10_ci_low": 0.23240704339458518,
+      "alpha_ndcg@10_ci_high": 0.31936722994070854,
+      "coverage@20": 0.589486921529175,
+      "coverage@20_ci_low": 0.5264587525150906,
+      "coverage@20_ci_high": 0.6565727699530517,
+      "context_hit_rate": 0.7464788732394366,
+      "context_hit_rate_ci_low": 0.676056338028169,
+      "context_hit_rate_ci_high": 0.8169014084507042,
+      "relevant_chunks_in_context": 1.943661971830986,
+      "relevant_chunks_in_context_ci_low": 1.6619718309859155,
+      "relevant_chunks_in_context_ci_high": 2.232394366197183,
+      "latency_p50_seconds": 0.1780330999990838,
+      "latency_p95_seconds": 0.21637050000026647
+    },
+    "hybrid_hyde": {
+      "recall@5": 0.1487115679532015,
+      "recall@5_ci_low": 0.11429126803038651,
+      "recall@5_ci_high": 0.18847254755396936,
+      "recall@10": 0.21664954005845175,
+      "recall@10_ci_low": 0.17641183147661207,
+      "recall@10_ci_high": 0.2600106034470039,
+      "ndcg@10": 0.1963020890991261,
+      "ndcg@10_ci_low": 0.15978034210548966,
+      "ndcg@10_ci_high": 0.2376820212215092,
+      "alpha_ndcg@10": 0.2955839047285686,
+      "alpha_ndcg@10_ci_low": 0.25330317589673457,
+      "alpha_ndcg@10_ci_high": 0.3406815173346476,
+      "coverage@20": 0.6240442655935614,
+      "coverage@20_ci_low": 0.5599765258215962,
+      "coverage@20_ci_high": 0.6921193829644534,
+      "context_hit_rate": 0.7676056338028169,
+      "context_hit_rate_ci_low": 0.6971830985915493,
+      "context_hit_rate_ci_high": 0.8380281690140845,
+      "relevant_chunks_in_context": 2.1971830985915495,
+      "relevant_chunks_in_context_ci_low": 1.8943661971830985,
+      "relevant_chunks_in_context_ci_high": 2.5211267605633805,
+      "latency_p50_seconds": 0.34698439999920083,
+      "latency_p95_seconds": 0.4239223000004131
+    }
+  },
+  "paired_delta_vs_hybrid_hyde": {
+    "bm25": {
+      "recall@5": {
+        "mean_delta": -0.05586210286433204,
+        "ci_low": -0.09142682662212609,
+        "ci_high": -0.022068210984372883
+      },
+      "recall@10": {
+        "mean_delta": -0.04873769811813981,
+        "ci_low": -0.08245432988595645,
+        "ci_high": -0.017922074972478712
+      },
+      "ndcg@10": {
+        "mean_delta": -0.05408796406226248,
+        "ci_low": -0.08437713440552594,
+        "ci_high": -0.023922773793980515
+      }
+    },
+    "dense": {
+      "recall@5": {
+        "mean_delta": -0.049429159073219084,
+        "ci_low": -0.08320380415865088,
+        "ci_high": -0.021688639758594013
+      },
+      "recall@10": {
+        "mean_delta": -0.07692370298273145,
+        "ci_low": -0.10769450892914346,
+        "ci_high": -0.051180500269570585
+      },
+      "ndcg@10": {
+        "mean_delta": -0.05626411973433781,
+        "ci_low": -0.08259121493231705,
+        "ci_high": -0.032797766176383795
+      }
+    },
+    "hybrid": {
+      "recall@5": {
+        "mean_delta": -0.020205616148536717,
+        "ci_low": -0.04723709040157055,
+        "ci_high": 0.0033445407696529417
+      },
+      "recall@10": {
+        "mean_delta": -0.028043178781628635,
+        "ci_low": -0.05048091807865356,
+        "ci_high": -0.008689044636162211
+      },
+      "ndcg@10": {
+        "mean_delta": -0.02018640700069058,
+        "ci_low": -0.039198889750276134,
+        "ci_high": -0.002897237452923772
+      }
+    }
+  },
+  "model_labels": {
+    "embedding": "text-embedding-3-small",
+    "generation": "gpt-4.1-mini"
+  }
+}

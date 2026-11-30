@@ -1,0 +1,94 @@
+{
+  "split": "test",
+  "metrics": {
+    "valid_citation_rate": 0.996,
+    "citations_valid": 498,
+    "citations_total": 500,
+    "citation_qrels_precision": 0.4726775956284153,
+    "qrels_judged_citations": 366,
+    "statements_carrying_citation_rate": 0.23430962343096234,
+    "statements_with_citations": 336,
+    "covered_nuggets_with_relevant_citation_rate": 0.6533864541832669,
+    "covered_nuggets_with_citation": 164,
+    "citation_judge_sample_size": 15,
+    "citation_judge_full_support_rate": 0.5333333333333333,
+    "citation_judge_full_or_partial_rate": 0.8666666666666667
+  },
+  "judge_decisions": [
+    {
+      "query_id": "75927945",
+      "doc_id": "langchain/docs/docs/integrations/document_loaders/unstructured_file.ipynb_0_6645",
+      "verdict": "partial"
+    },
+    {
+      "query_id": "75927945",
+      "doc_id": "langchain/docs/docs/how_to/document_loader_pdf.ipynb_28893_36959",
+      "verdict": "full"
+    },
+    {
+      "query_id": "75927945",
+      "doc_id": "langchain/docs/docs/integrations/providers/unstructured.mdx_0_8234",
+      "verdict": "partial"
+    },
+    {
+      "query_id": "76080831",
+      "doc_id": "langchain/libs/community/langchain_community/vectorstores/chroma.py_9474_18197",
+      "verdict": "full"
+    },
+    {
+      "query_id": "76080831",
+      "doc_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_22343_31938",
+      "verdict": "full"
+    },
+    {
+      "query_id": "76124316",
+      "doc_id": "langchain/docs/docs/integrations/llms/azure_ml.ipynb_7629_12482",
+      "verdict": "full"
+    },
+    {
+      "query_id": "76124316",
+      "doc_id": "langchain/docs/docs/integrations/llms/databricks.ipynb_0_7578",
+      "verdict": "full"
+    },
+    {
+      "query_id": "76174236",
+      "doc_id": "langchain/libs/langchain/langchain/indexes/vectorstore.py_0_6970",
+      "verdict": "none"
+    },
+    {
+      "query_id": "76174236",
+      "doc_id": "langchain/docs/docs/how_to/vectorstores.mdx_0_5549",
+      "verdict": "partial"
+    },
+    {
+      "query_id": "76174236",
+      "doc_id": "langchainjs/docs/core_docs/docs/how_to/vectorstore_retriever.mdx_0_2415",
+      "verdict": "none"
+    },
+    {
+      "query_id": "76174236",
+      "doc_id": "langchain/templates/csv-agent/ingest.py_0_405",
+      "verdict": "partial"
+    },
+    {
+      "query_id": "76199653",
+      "doc_id": "langchain/docs/docs/tutorials/rag.ipynb_29081_36615",
+      "verdict": "full"
+    },
+    {
+      "query_id": "76199653",
+      "doc_id": "langchain/docs/docs/versions/migrating_chains/stuff_docs_chain.ipynb_0_7018",
+      "verdict": "partial"
+    },
+    {
+      "query_id": "76265631",
+      "doc_id": "langchain/libs/community/langchain_community/vectorstores/chroma.py_0_9468",
+      "verdict": "full"
+    },
+    {
+      "query_id": "76265631",
+      "doc_id": "langchain/docs/docs/how_to/vectorstores.mdx_0_5549",
+      "verdict": "full"
+    }
+  ]
+}
